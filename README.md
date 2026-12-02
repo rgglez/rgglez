@@ -1,6 +1,17 @@
-<h1>rodolfo.gg | <img src="https://komarev.com/ghpvc/?username=rgglez&label=Profile%20views&color=0e75b6&style=flat" alt="rgglez" style="height:16px!important;" /> <img src="https://img.shields.io/github/stars/rgglez?style=flat" style="height:16px!important;" /> <img src="https://img.shields.io/github/followers/rgglez?style=flat" style="height:16px!important;" /> <a href="https://linkedin.com/in/rggonzalez" alt="LinkedIn"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff" style="height:16px!important;" /></a></h1>
+<h1>rodolfo.gg | <img
+src="https://komarev.com/ghpvc/?username=rgglez&label=Profile%20views&color=0e75b6&style=flat"
+alt="rgglez" style="height:16px!important;" /> <img
+src="https://img.shields.io/github/stars/rgglez?style=flat"
+style="height:16px!important;" /> <img
+src="https://img.shields.io/github/followers/rgglez?style=flat"
+style="height:16px!important;" /> <a href="https://linkedin.com/in/rggonzalez"
+alt="LinkedIn"><img
+src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff"
+style="height:16px!important;" /></a></h1>
 
-My repositories feature open source software I've written in JavaScript, Go, Python, C, PHP, and other languages, as well as frameworks such as Yii or Svelte. Forked repositories include code improvements or updates made by me.
+My repositories feature open source software I've written in JavaScript, Go,
+Python, C, PHP, and other languages, as well as frameworks such as Yii or
+Svelte. Forked repositories include code improvements or updates made by me.
 
 ## 🛠️ Tech Stack
 
@@ -47,7 +58,6 @@ My repositories feature open source software I've written in JavaScript, Go, Pyt
 ![.NET](https://img.shields.io/badge/-.NET-512ad5?logo=dotnet&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/-Bootstrap-7b12f8?logo=Bootstrap&logoColor=white)
 [![Pytest](https://img.shields.io/badge/Pytest-fff?logo=pytest&logoColor=000)](#)
-[![PyTorch](https://img.shields.io/badge/PyTorch-ee4c2c?logo=pytorch&logoColor=white)](#)
 
 ### Systems administration
 
@@ -113,6 +123,16 @@ My repositories feature open source software I've written in JavaScript, Go, Pyt
 ![Moodle](https://img.shields.io/badge/-Moodle-ea812a?logo=Moodle&logoColor=white)
 [![PayPal](https://img.shields.io/badge/PayPal-003087?logo=paypal&logoColor=fff)](#)
 
+### Coding Agents and AI
+
+![Agents](https://img.shields.io/badge/agents-Claude%20%7C%20Codex%20%7C%20Cursor%20%7C%20Gemini%20%7C%20OpenCode%20%7C%20Qwen-black)
+![Hugging Face](https://img.shields.io/badge/-HuggingFace-3B4252?style=flat&logo=huggingface&logoColor=)
+![Ollama](https://img.shields.io/badge/-Ollama-000000?style=flat&logo=ollama&logoColor=white)
+![DeepSeek Harness](https://img.shields.io/badge/DeepSeek%20Harness-plugin%20suite-4f6ef7)
+[![PyTorch](https://img.shields.io/badge/PyTorch-ee4c2c?logo=pytorch&logoColor=white)](#)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-DeepLearning-orange?logo=tensorflow)
+![Jupyter Notebook](https://img.shields.io/badge/Jupyter%20Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white)
+
 ### Hardware
 
 ![PC](https://img.shields.io/badge/-PC-ffffff?logo=PC&logoColor=black)
@@ -153,4 +173,6 @@ My repositories feature open source software I've written in JavaScript, Go, Pyt
 
 ## 🍕 Support me
 
-<a href="https://bmc.link/rggonzalez" alt="Buy Me A Coffee"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?&logo=buy-me-a-coffee&logoColor=black" style="height:16px!important;" /></a>
+<a href="https://bmc.link/rggonzalez" alt="Buy Me A Coffee"><img
+src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?&logo=buy-me-a-coffee&logoColor=black"
+style="height:16px!important;" /></a>
